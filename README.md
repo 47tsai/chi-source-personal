@@ -13,7 +13,7 @@ https://ipap.chi.qzz.io
 <!-- AUTO-UPDATE-APPS:START -->
 ## Apps 更新狀態
 
-- **最近自動檢查：** 2026-12-02 03:01:28（UTC+8）
+- **最近自動檢查：** 2026-12-02 04:01:27（UTC+8）
 - **最近內容更新：** 2026-12-01 04:01:24（UTC+8）
 
 | App | 原倉庫 | 狀態 | 最新版本 | 版本日期 | 上次更新 |
@@ -21,7 +21,7 @@ https://ipap.chi.qzz.io
 | **[SpooferPro Pokemon GO](https://spooferpro.com)** | SpooferPro | Unchanged | 0.439.0 | 2026-11-26 | 2026-11-26 |
 | **[Animeko](https://github.com/maxchang3/ani-altstore-source)** | openani | Unchanged | 6.4.1 | 2026-11-18 | 2026-11-18 |
 | **[Kazumi](https://github.com/ChouChiu/Kazumi-AltStore-Source)** | Predidit | Unchanged | 2.4.7 | 2026-11-26 | 2026-11-26 |
-| **[Aidoku](https://github.com/Aidoku/Aidoku)** | Skitty | **Updated** | 0.9.1 | 2026-11-30 | **2026-12-01** |
+| **[Aidoku](https://github.com/Aidoku/Aidoku)** | Skitty | Unchanged | 0.9.1 | 2026-11-30 | 2026-11-30 |
 | **[Photos Backup](https://github.com/g8row/PhotosBackup)** | g8row | Unchanged | 0.4.1 | 2026-11-27 | 2026-11-27 |
 | **[AirCard-iOS](https://github.com/Mak5er/AirCard-iOS)** | Mak5er | Unchanged | 1.3.2 | 2026-10-04 | 2026-10-04 |
 | **[EnsWilde](https://github.com/YangJiiii/EnsWilde)** | YangJiiii | Unchanged | 3.1.3 | 2026-02-25 | 2026-02-25 |
@@ -31,6 +31,6 @@ https://ipap.chi.qzz.io
 <!-- AUTO-UPDATE-APPS:END -->
 
 <!-- AUTO-UPDATE-STATUS-TIMES:START -->
-<!-- {"Aidoku": "2026-12-01 04:01:24"} -->
+<!-- {} -->
 <!-- AUTO-UPDATE-STATUS-TIMES:END -->
 
