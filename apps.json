@@ -1611,6 +1611,7 @@
         }
       ],
       "tintColor": "#30E0F0",
+      "category": "utilities",
       "versions": [
         {
           "version": "1.7.0",
@@ -1621,7 +1622,6 @@
           "minOSVersion": "17.0"
         }
       ],
-      "category": "other",
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
