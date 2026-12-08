@@ -468,6 +468,15 @@
       },
       "versions": [
         {
+          "version": "2.4.9",
+          "buildVersion": "20409",
+          "date": "2026-12-07T13:44:44.000Z",
+          "localizedDescription": "- 新增 android 平台计算着色器支持以加速超分辨率计算\r\n- 优化视频解析器",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "size": 30514267,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "2.4.8",
           "buildVersion": "20408",
           "date": "2026-12-06T14:02:10.000Z",
@@ -1357,18 +1366,9 @@
           "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/1.4.6/Kazumi_ios_1.4.6_no_sign.ipa",
           "size": 38085576,
           "minOSVersion": "13.0"
-        },
-        {
-          "version": "1.4.5",
-          "buildVersion": "10405",
-          "date": "2024-12-06T11:58:40.000Z",
-          "localizedDescription": "- 新增 HarmonyNext 平台支持 (@ErBWs)\r\n- 重构播放器实现 (这将修复大部分播放器问题) (#433 #426 #371 #353 #290 #248) (@Predidit)\r\n- 修复番剧排名始终为0的问题 (@ErBWs)\r\n- 修复吐槽箱不显示的问题 (@bggRGjQaUbCoE)\r\n- 修复启动页面状态栏遮挡问题 (#280) (@Predidit)",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/1.4.5/Kazumi_ios_1.4.5_no_sign.ipa",
-          "size": 36112149,
-          "minOSVersion": "13.0"
         }
       ],
-      "subtitle": "Predidit（2026-12-06）"
+      "subtitle": "Predidit（2026-12-07）"
     },
     {
       "name": "Aidoku",
