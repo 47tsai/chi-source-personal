@@ -20,7 +20,7 @@
   "apps": [
     {
       "name": "SpooferPro Pokemon GO",
-      "subtitle": "SpooferPro（2026-11-26）",
+      "subtitle": "SpooferPro（2026-12-10）",
       "bundleIdentifier": "com.nianticlabs.pokemongo",
       "tintColor": "#FFA900",
       "developerName": "SpooferPro",
@@ -75,6 +75,15 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.441.1",
+          "buildVersion": "0.764",
+          "date": "2026-12-10T22:10:28+00:00",
+          "size": 184166163,
+          "downloadURL": "https://download.spooferpro.com/SpooferPro-0.441.1-0.764.RLS.ipa",
+          "localizedDescription": "SpooferPro-0.441.1-0.764.RLS.ipa",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.439.0",
           "buildVersion": "0.763",
@@ -1630,10 +1639,10 @@
   ],
   "news": [
     {
-      "title": "SpooferPro 0.439.0",
-      "identifier": "0.439.0-0.763",
-      "caption": "0.439.0-0.763 is now supported",
-      "date": "2026-11-26T03:58:53+00:00",
+      "title": "SpooferPro 0.441.1",
+      "identifier": "0.441.1-0.764",
+      "caption": "0.441.1-0.764 is now supported",
+      "date": "2026-12-10T22:10:28+00:00",
       "tintColor": "#FFA900",
       "notify": true,
       "appID": "com.nianticlabs.pokemongo"
